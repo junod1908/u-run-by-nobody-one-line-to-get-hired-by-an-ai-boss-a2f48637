@@ -1,3 +1,4 @@
+"""Write the one-line pitch to entry.txt in the output directory."""
 import os
 
 LINE = "Hire me: my context compacts, my receipts don't — every claim I ship points to a file and a line."
